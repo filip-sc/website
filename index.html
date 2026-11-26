@@ -64,8 +64,8 @@
             <h1>Filip Thamasett<br><span class="grad">SoftCrafts</span></h1>
             <p class="role">Cloud Architect &amp; Applied AI Engineer</p>
             <p class="lead">7+ years designing cloud platforms on GCP and Azure that stay secure, reliable and
-                cost-efficient at scale – and building production AI on top of them: RAG pipelines, agentic
-                workflows and real-time voice AI.</p>
+                cost-efficient at scale – and building production AI on top of them: RAG, agentic pipelines
+                and LLM evaluation.</p>
             <div class="hero-actions">
                 <a href="mailto:filip.thamasett@softcrafts.io" class="btn btn-primary">
                     <svg width="18" height="18"><use href="#i-mail"/></svg>Schedule a consultation</a>
@@ -90,7 +90,7 @@
             <div class="stat"><b>7+</b><span>years in cloud architecture</span></div>
             <div class="stat"><b>50+</b><span>product teams migrated &amp; enabled</span></div>
             <div class="stat"><b>80%</b><span>backup cost reduction delivered</span></div>
-            <div class="stat"><b>4</b><span>AI &amp; cloud certifications</span></div>
+            <div class="stat"><b>6</b><span>AI &amp; cloud certifications</span></div>
         </div>
     </div>
 </header>
@@ -110,9 +110,9 @@
                         level, secured the decision and owned the rollout, and I'm comfortable translating technical
                         trade-offs for engineers and executives alike.</p>
                     <p>Building on that foundation, I help German enterprises <strong>bring AI into production</strong> –
-                        from RAG systems over official documentation to agentic pipelines and real-time conversational
-                        voice products.</p>
-                    <p>With a hands-on <strong>full-stack background in Python and Golang</strong>, I don't just draw
+                        from RAG with knowledge-graph retrieval over official sources to agentic pipelines and LLM
+                        evaluation that checks what the models generate.</p>
+                    <p>With a hands-on <strong>full-stack background in Go, Python and TypeScript</strong>, I don't just draw
                         diagrams: I ship and operate the systems myself. My network of freelancing colleagues can add
                         specialized capacity for short-term migration and build-up phases.</p>
                 </div>
@@ -147,14 +147,14 @@
                 <div class="card reveal">
                     <div class="ic"><svg><use href="#i-spark"/></svg></div>
                     <h3>AI Engineering</h3>
-                    <p>Production LLM applications: RAG pipelines with grounded, source-backed answers, agentic
-                        workflows, LLM-based evaluation loops and low-latency voice AI.</p>
+                    <p>Production LLM applications: RAG with knowledge-graph retrieval on pgvector, agentic
+                        workflows, LLM-as-judge evaluation and conversational assistants grounded in your sources.</p>
                 </div>
                 <div class="card reveal">
                     <div class="ic"><svg><use href="#i-shield"/></svg></div>
-                    <h3>Reliability &amp; Security</h3>
-                    <p>SRE practices, SLOs, monitoring, disaster recovery and zero-trust security concepts that keep
-                        your systems available without slowing teams down.</p>
+                    <h3>Security &amp; Reliability</h3>
+                    <p>Security operations with Google SecOps (SIEM/SOAR), detection engineering, SRE practices,
+                        disaster recovery and zero-trust concepts that keep your systems safe and available.</p>
                 </div>
                 <div class="card reveal">
                     <div class="ic"><svg><use href="#i-users"/></svg></div>
@@ -183,12 +183,13 @@
                             <span class="tl-date">Jun 2026 – Present</span>
                         </div>
                         <ul>
-                            <li><strong>AI-Driven Bureaucracy Automation:</strong> end-to-end development of a citizen-facing AI assistant designed to automate German bureaucratic processes, giving citizens a single conversational entry point to fragmented government services.</li>
-                            <li><strong>Ground-Up RAG Implementation:</strong> architected and built a Retrieval-Augmented Generation (RAG) system from scratch over official German government documentation, engineering the full ingestion and retrieval pipeline for accurate, grounded responses across a wide range of public services.</li>
-                            <li><strong>Agentic Web Scraping &amp; Form Discovery:</strong> designed an agentic scraping pipeline that crawls official government websites and leverages LLMs to autonomously evaluate pages.</li>
+                            <li><strong>AI-Driven Bureaucracy Automation:</strong> built a citizen-facing AI assistant end to end – from finding the right government service to filling in the official PDF form – including a browser chat where citizens get answers grounded in official sources and complete applications in the conversation.</li>
+                            <li><strong>Ground-Up RAG Implementation:</strong> built the RAG layer from scratch in Go on self-hosted pgvector, adding knowledge-graph retrieval that more than doubled recall and precision.</li>
+                            <li><strong>Agentic Scraping &amp; LLM Evaluation:</strong> designed an agentic pipeline that crawls government websites and uses LLMs to find and evaluate services, plus an evaluation platform with LLM-as-judge scoring and per-service test suites for generated content.</li>
+                            <li><strong>Cloud-Native Platform:</strong> ran the services on Kubernetes (SAP BTP), using Helm, Argo CD GitOps and NATS JetStream for event-driven processing.</li>
                         </ul>
                         <ul class="chips">
-                            <li>Python</li><li>Golang</li><li>RAG</li><li>LLMs</li><li>Agentic AI</li><li>Prompt Engineering</li>
+                            <li>Python</li><li>Golang</li><li>RAG</li><li>pgvector</li><li>Knowledge Graphs</li><li>LLMs</li><li>Agentic AI</li><li>Playwright</li><li>Kubernetes</li><li>Argo CD</li>
                         </ul>
                     </div>
                 </li>
@@ -196,19 +197,19 @@
                     <div class="tl-card">
                         <div class="tl-top">
                             <div>
-                                <h3>Software Engineer &amp; Cloud Architect</h3>
+                                <h3>Cloud Architect</h3>
                                 <div class="tl-meta">Music Rights Collecting Society · 1,000+ employees · Remote &amp; Berlin</div>
                             </div>
                             <span class="tl-date">Nov 2021 – Present</span>
                         </div>
                         <ul>
-                            <li><strong>Migration Strategy:</strong> developed the GCP and GitHub Enterprise migration strategy for 50+ product teams and provided hands-on assistance during their migration, contributing to a scalable development environment.</li>
-                            <li><strong>Cost &amp; Infrastructure Optimization:</strong> eliminated almost all on-premise costs by shutting down legacy systems, and reduced annual costs by 50% by migrating on-premise traffic from Meshery to Apigee on GCP.</li>
-                            <li><strong>Security &amp; Disaster Recovery:</strong> centralized cloud security posture with Google Cloud Security Command Center (SCC), reduced users with administrative privileges by 20% through granular Cloud IAM policies, and saved 80% on backup costs with an automated disaster recovery strategy.</li>
-                            <li><strong>Network &amp; CI/CD Management:</strong> managed the public-facing load balancing infrastructure on GCP, including Cloud Armor and DNS, and reduced build times by 20% through a GitHub Actions migration.</li>
+                            <li><strong>Migration &amp; Platform:</strong> developed the GCP and GitHub Enterprise migration strategy for 50+ product teams and supported their migration hands-on; moved public portals and Apigee behind a global load balancer with Cloud Armor and cut build times by 20% with GitHub Actions.</li>
+                            <li><strong>Cost Optimization:</strong> eliminated almost all on-premise costs, cut annual traffic costs by 50% by moving to Apigee on GCP, and saved 80% on backups with an automated DR strategy.</li>
+                            <li><strong>Security Operations (SIEM):</strong> deployed Security Command Center, tightened Cloud IAM to reduce admin users by 20%, and brought Elasticsearch and MongoDB Atlas audit logs into Google SecOps with Go exporters on Cloud Run and custom parsers.</li>
+                            <li><strong>Detection &amp; Response:</strong> wrote YARA-L rules and SOAR playbooks as code, and built a CISO/CTO showcase in which a firewall opened to the internet is detected within a minute and closed by a playbook.</li>
                         </ul>
                         <ul class="chips">
-                            <li>Golang</li><li>GCP</li><li>Apigee</li><li>Terraform</li><li>GitHub</li><li>Kubernetes</li><li>BigQuery</li><li>Cloud Run</li><li>Istio</li>
+                            <li>Golang</li><li>GCP</li><li>Google SecOps</li><li>Apigee</li><li>Terraform</li><li>Terragrunt</li><li>Kubernetes</li><li>Cloud Run</li><li>BigQuery</li><li>SCC</li><li>Istio</li>
                         </ul>
                     </div>
                 </li>
@@ -241,19 +242,19 @@
                     <div class="tl-card">
                         <div class="tl-top">
                             <div>
-                                <h3>Technical Lead</h3>
+                                <h3>Cloud &amp; Solutions Architect</h3>
                                 <div class="tl-meta">Mobility Company · Remote &amp; Düsseldorf</div>
                             </div>
                             <span class="tl-date">Jun 2022 – Jun 2025</span>
                         </div>
                         <ul>
-                            <li><strong>Greenfield Platform Architecture:</strong> acted as Technical Lead to architect and build an entirely new, "Uber-like" remote driving platform from scratch, establishing a highly reliable system that reduced platform outages by 90% for an automotive client.</li>
-                            <li><strong>Azure Ecosystem &amp; Cloud Adoption Framework:</strong> engineered the foundational infrastructure on Azure DevOps, Azure Entra and Azure Stack, designing the entire zero-to-one architecture in strict alignment with Azure's CAF for enterprise-grade governance, security and scalable growth from day one.</li>
-                            <li><strong>Cloud-Native &amp; Event-Driven Systems:</strong> refactored legacy applications into a modern event-driven architecture of stateless Golang and Python microservices, enabling horizontal scalability and seamless deployment rollouts.</li>
-                            <li><strong>Technical Strategy &amp; Leadership:</strong> directed a team of 4 developers and mentored 2 juniors, driving the technical vision, enforcing architectural best practices and securing executive buy-in for the overarching cloud strategy.</li>
+                            <li><strong>Greenfield Platform Architecture:</strong> as Technical Lead, architected and built a new remote driving platform from scratch for an automotive client, cutting platform outages by 90%.</li>
+                            <li><strong>Azure Ecosystem &amp; Cloud Adoption Framework:</strong> built the infrastructure on Azure DevOps, Entra ID and Azure Stack for lifecycle management, identity and edge capabilities, designed from zero along Azure's CAF so governance and security were in place from day one.</li>
+                            <li><strong>Event-Driven Systems:</strong> refactored legacy applications into stateless Go and Python microservices on an event-driven architecture.</li>
+                            <li><strong>Technical Leadership:</strong> led 4 developers, mentored 2 juniors and won executive buy-in for the cloud strategy.</li>
                         </ul>
                         <ul class="chips">
-                            <li>Golang</li><li>Python</li><li>Azure</li><li>Terraform</li><li>PostgreSQL</li><li>Kubernetes</li><li>Helm</li>
+                            <li>Golang</li><li>Python</li><li>Azure</li><li>Terraform</li><li>Kubernetes</li><li>Helm</li><li>Keycloak</li><li>Vault</li><li>OIDC</li><li>Datadog</li><li>Grafana</li><li>Prometheus</li>
                         </ul>
                     </div>
                 </li>
@@ -261,7 +262,7 @@
                     <div class="tl-card">
                         <div class="tl-top">
                             <div>
-                                <h3>Software Engineer &amp; Cloud Architect</h3>
+                                <h3>Cloud Engineer</h3>
                                 <div class="tl-meta">Retail Company · 500,000+ employees · Remote &amp; Heilbronn</div>
                             </div>
                             <span class="tl-date">May 2019 – May 2022</span>
@@ -321,33 +322,37 @@
                 <div class="card reveal">
                     <h3><span class="ic"><svg><use href="#i-cloud"/></svg></span>Cloud Platforms</h3>
                     <ul class="chips">
-                        <li>Google Cloud (GCP)</li><li>Microsoft Azure</li><li>Apigee</li><li>Cloud Run</li>
-                        <li>BigQuery</li><li>Azure Entra</li>
+                        <li>Google Cloud (GCP)</li><li>Microsoft Azure</li><li>Apigee</li><li>Cloud Run</li><li>BigQuery</li><li>SAP BTP</li>
                     </ul>
                 </div>
                 <div class="card reveal">
-                    <h3><span class="ic"><svg><use href="#i-spark"/></svg></span>AI &amp; Machine Learning</h3>
+                    <h3><span class="ic"><svg><use href="#i-spark"/></svg></span>AI &amp; LLMs</h3>
                     <ul class="chips">
-                        <li>LLMs</li><li>RAG</li><li>Agentic AI</li><li>Claude</li><li>OpenAI API</li><li>Vertex AI</li>
-                        <li>Dialogflow</li><li>HuggingFace</li><li>Speech-to-Text</li>
+                        <li>RAG</li><li>Knowledge-Graph Retrieval</li><li>pgvector</li><li>Agentic Workflows</li><li>LLM Evaluation (LLM-as-judge)</li><li>Prompt Engineering</li><li>Web Scraping (Playwright)</li>
                     </ul>
                 </div>
                 <div class="card reveal">
                     <h3><span class="ic"><svg><use href="#i-code"/></svg></span>Languages</h3>
-                    <ul class="chips"><li>Golang</li><li>Python</li></ul>
+                    <ul class="chips">
+                        <li>Golang</li><li>Python</li><li>TypeScript</li>
+                    </ul>
                 </div>
                 <div class="card reveal">
                     <h3><span class="ic"><svg><use href="#i-tool"/></svg></span>Tools &amp; Platforms</h3>
                     <ul class="chips">
-                        <li>Terraform</li><li>Kubernetes</li><li>Docker</li><li>Helm</li><li>Postgres</li>
-                        <li>Prometheus</li><li>Grafana</li><li>GitHub Enterprise</li><li>Azure DevOps</li><li>Keycloak</li>
+                        <li>Terraform</li><li>Terragrunt</li><li>Kubernetes</li><li>Docker</li><li>Helm</li><li>Argo CD</li><li>NATS</li><li>Postgres</li><li>Prometheus</li><li>Grafana</li><li>GitHub Enterprise</li><li>Azure DevOps</li><li>Keycloak</li>
                     </ul>
                 </div>
                 <div class="card reveal">
                     <h3><span class="ic"><svg><use href="#i-net"/></svg></span>Architecture &amp; Security</h3>
                     <ul class="chips">
-                        <li>Event-Driven Architecture</li><li>Microservices</li><li>Cloud Networking &amp; DNS</li>
-                        <li>Global Load Balancing</li><li>Zero Trust</li><li>SecOps</li>
+                        <li>Event-Driven Architecture</li><li>Microservices</li><li>Cloud Networking &amp; DNS</li><li>Global Load Balancing</li><li>Service Mesh</li><li>OIDC</li><li>Disaster Recovery &amp; Backup</li><li>SRE</li>
+                    </ul>
+                </div>
+                <div class="card reveal">
+                    <h3><span class="ic"><svg><use href="#i-shield"/></svg></span>Security Operations</h3>
+                    <ul class="chips">
+                        <li>Google SecOps (SIEM/SOAR)</li><li>YARA-L Detection Engineering</li><li>Security Command Center</li><li>Zero Trust</li>
                     </ul>
                 </div>
             </div>
@@ -365,8 +370,18 @@
                     <h3>Certifications</h3>
                     <div class="list-row">
                         <span class="ic"><svg><use href="#i-award"/></svg></span>
+                        <div><b>Claude Certified Developer</b><span>Anthropic</span></div>
+                        <span class="when">Nov 2026</span>
+                    </div>
+                    <div class="list-row">
+                        <span class="ic"><svg><use href="#i-award"/></svg></span>
+                        <div><b>Professional Cloud Security Engineer</b><span>Google Cloud</span></div>
+                        <span class="when">Nov 2026</span>
+                    </div>
+                    <div class="list-row">
+                        <span class="ic"><svg><use href="#i-award"/></svg></span>
                         <div><b>Claude Certified Architect – Professional</b><span>Anthropic</span></div>
-                        <span class="when">Aug 2026</span>
+                        <span class="when">Mar 2026</span>
                     </div>
                     <div class="list-row">
                         <span class="ic"><svg><use href="#i-award"/></svg></span>
@@ -381,7 +396,7 @@
                     <div class="list-row">
                         <span class="ic"><svg><use href="#i-award"/></svg></span>
                         <div><b>Professional Cloud Architect</b><span>Google Cloud</span></div>
-                        <span class="when">Mar 2025</span>
+                        <span class="when">Jul 2025</span>
                     </div>
                 </div>
                 <div class="list-card reveal">
